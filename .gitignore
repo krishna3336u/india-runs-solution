@@ -1,0 +1,11 @@
+# Data files (too large for GitHub)
+data/
+output/
+*.csv
+!sample_*.csv
+*.gz
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
